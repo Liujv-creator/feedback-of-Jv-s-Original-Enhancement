@@ -1,27 +1,14 @@
-如果你是中国果孽玩家，请进入bbsmc中，作者的主页https://bbsmc.net/user/Liujv以进行反馈
+如果你是中国国内玩家，请进入bbsmc中，作者的主页https://bbsmc.net/user/Liujv以进行反馈
 # Feedback for Jv's Original Enhancement Modpack
 This repository is used to collect bugs, crashes and optimization suggestions for Loader 26.1.2 vanilla-enhanced modpack.
 
-## For Overseas Players
+## Notice for Overseas Players
 You can click the "Issues" tab at the top to create feedback normally, I will reply to all submissions regularly.
-
-## Notice for Chinese Domestic Users
-Due to domestic network restrictions, you may not be able to access GitHub normally.
-### 1. Mirror browsing method (only view, cannot reply/create issues)
-Replace `github.com` with `kkgithub.com` in the page URL:
-Original link: https://github.com/Liujv-creator/feedback-of-Jv-s-Original-Enhancement/issues
-Mirror link: https://kkgithub.com/Liujv-creator/feedback-of-Jv-s-Original-Enhancement/issues
-
-### 2. Alternative domestic feedback channel
-Check the local README file inside the modpack:
-Open the mod instance folder in PCL to view the domestic communication group information.
 
 ## Known Minor Unfixed Bug
 There is an unresolved 3D resource pack lever animation bug, which barely affects normal gameplay.
 
 ## Some other tips
-   1，Due to copyright restrictions, I cannot include Cupboard by its creator someaddon in this published modpack.
-      However, I believe its performance optimization mods would greatly benefit the operation of my modpack. 
-   2，Weskerson's 3D Items. This is an excellent 3D resource pack. However, I am unable to include it in my published modpack due to my custom configuration edits. 
+   1，Weskerson's 3D Items. This is an excellent 3D resource pack. However, I am unable to include it in my published modpack due to my custom configuration edits. 
       I recommend players install this pack separately to replace Actually Stuff, which has an unresolved lever animation bug.
       You may want to disable the held lantern animations in Weskerson's 3D Items, as they do not look aesthetically pleasing.
